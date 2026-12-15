@@ -1,7 +1,7 @@
-com.autonomousapps.dependency-analysis:com.autonomousapps.dependency-analysis.gradle.plugin:3.20.4
-com.autonomousapps:antlr:4.13.2.2
+com.autonomousapps.dependency-analysis:com.autonomousapps.dependency-analysis.gradle.plugin:3.21.0
+com.autonomousapps:antlr:4.13.2.3
 com.autonomousapps:asm-relocated:9.10.1.0
-com.autonomousapps:dependency-analysis-gradle-plugin:3.20.4
+com.autonomousapps:dependency-analysis-gradle-plugin:3.21.0
 com.autonomousapps:graph-support:0.15.0
 com.autonomousapps:kotlin-editor-relocated:0.25.0
 com.autonomousapps:variant-artifacts:0.7.0
