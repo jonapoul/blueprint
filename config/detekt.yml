@@ -18,13 +18,17 @@ potential-bugs:
   UnnamedParameterUse:
     active: false
 
+standard-library:
+  UnnecessaryApply:
+    active: false
+  MultilineRawStringIndentation:
+    active: false
+
 style:
   CascadingCallWrapping:
     # clashes with ktfmt
     active: false
-  UnnecessaryApply:
-    active: false
-  MultilineRawStringIndentation:
+  OneTopLevelClassOrObjectPerFile:
     active: false
   RedundantVisibilityModifier:
     active: false
